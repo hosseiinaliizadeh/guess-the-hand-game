@@ -136,29 +136,18 @@ C#، Windows Forms، .NET Framework 4.7.2 و Visual Studio.
 
 [English](#english) · [فارسی](#persian) · [Screenshots & Demo / تصاویر و نمونه اجرا](#media)
 
-> Screenshots and demo will be added here. / تصاویر و نمونه اجرا به‌زودی در این بخش قرار می‌گیرند.
 
-<!--
-MAINTAINER / راهنمای صاحب پروژه:
-Create docs/media/ at the repository root (next to README.md).
-Upload the files listed below with the exact names. Uncomment each corresponding block when its file exists.
-پوشه docs/media را کنار README.md بسازید؛ فایل‌ها را با همین نام‌ها آپلود کنید و پس از آپلود، علامت‌های کامنت هر بخش را بردارید.
-Delete the visible "Screenshots and demo will be added here" notice when media is available.
-پس از افزودن تصاویر، پیام «به‌زودی» را حذف کنید.
-Use synthetic sample data; do not show personal information. / از اطلاعات ساختگی استفاده کنید.
--->
 
-<!--
 ### Player names and target score / صفحه تنظیم نام بازیکنان و امتیاز هدف
 
 ![Player names and target score / صفحه تنظیم نام بازیکنان و امتیاز هدف](docs/media/game-setup.png)
--->
 
-<!--
+
+
 ### Hand selection and score display / محیط بازی، انتخاب دست و امتیازها
 
 ![Hand selection and score display / محیط بازی، انتخاب دست و امتیازها](docs/media/gameplay.png)
--->
+
 
 <!--
 ### One complete guessing round / یک دور کامل حدس زدن
